@@ -38,10 +38,17 @@ Du startest Diktat und Gedanken über die Menüleiste oder Kurzbefehle. Ab macOS
 4. Der Einführung folgen und **Mikrofon** und **Bedienungshilfen** erlauben.
 
 <details>
-<summary>Prüfsumme (SHA-256) von Version 3.4.0</summary>
+<summary>Prüfsumme (SHA-256) von Version 3.4.1</summary>
 
-`10f7d5841726d32ff6a3554eba465b46fbfefb19e08dc7a72360bc67416ae795`
+`bae9fd37c4c7cae953af71ec99c2b99cb65367e5fe33c934ef8d9ae6f71c983b`
 </details>
+
+## Neu in 3.4.1
+
+- Die Diktat-Anzeige erscheint auch über Apps im Vollbild.
+- Kürzel, die hängen bleiben, erholen sich von selbst.
+- Beim Aufnehmen bleibt weniger Speicher belegt.
+- Schon vorbereitet auf macOS 27.3: Fehlt dort die neue Einfüge-Berechtigung, fragt VS VOICE danach und sagt dir genau, wo du sie erteilst, statt deinen Text zu verlieren.
 
 ## Deine Daten
 
